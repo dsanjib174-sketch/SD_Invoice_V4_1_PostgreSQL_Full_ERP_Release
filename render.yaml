@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sd-invoice-v4-1-full-erp
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
